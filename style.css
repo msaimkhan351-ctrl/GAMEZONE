@@ -1,5 +1,6 @@
 
-/* BASIC SETTINGS */
+/* GAMEZONE - MODERN GAMING DESIGN */
+
 * {
     margin: 0;
     padding: 0;
@@ -7,111 +8,137 @@
 }
 
 body {
-    background-color: #0b0b16;
-    color: white;
+    background: #080812;
+    color: #ffffff;
     font-family: Arial, sans-serif;
 }
 
-/* NAVIGATION BAR */
+/* NAVIGATION */
+
 header {
-    background-color: #151525;
+    background: #10101f;
     padding: 22px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 1px solid #292044;
 }
 
 header h1 {
     color: #a855f7;
     font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
 nav a {
-    color: white;
+    color: #ddd;
     text-decoration: none;
     margin-left: 25px;
-    font-size: 16px;
+    font-size: 15px;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #a855f7;
+    color: #c084fc;
 }
 
-/* HOME SECTION */
+/* HERO SECTION */
+
 .hero {
     text-align: center;
-    padding: 110px 20px;
-    background: linear-gradient(135deg, #241044, #101b35);
+    padding: 120px 20px;
+    background:
+        radial-gradient(circle at top, #482078 0%, transparent 55%),
+        linear-gradient(135deg, #17102c, #0b1022);
 }
 
 .hero h2 {
-    font-size: 40px;
+    font-size: 52px;
     margin-bottom: 20px;
+    font-weight: 800;
 }
 
 .hero p {
-    color: #cccccc;
-    margin-bottom: 30px;
+    color: #c4c4d4;
+    font-size: 17px;
+    margin-bottom: 35px;
 }
 
 .btn {
     display: inline-block;
-    background: #9333ea;
-    padding: 14px 28px;
+    background: linear-gradient(90deg, #9333ea, #6366f1);
+    padding: 15px 32px;
     color: white;
     text-decoration: none;
-    border-radius: 8px;
+    border-radius: 9px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 .btn:hover {
-    background: #6d28d9;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #9333ea66;
 }
 
 /* GAMES SECTION */
+
 #games {
-    padding: 65px 8%;
+    padding: 75px 8%;
     text-align: center;
 }
 
 #games h2 {
-    font-size: 30px;
-    margin-bottom: 35px;
-    color: #a855f7;
+    font-size: 34px;
+    margin-bottom: 40px;
+    color: #c084fc;
 }
+
+/* GAME CARDS */
 
 .game {
     display: inline-block;
-    background: #19192c;
-    padding: 35px;
-    width: 260px;
+    vertical-align: top;
+    background: linear-gradient(145deg, #19192e, #111120);
+    padding: 35px 25px;
+    width: 270px;
+    min-height: 190px;
     margin: 12px;
-    border-radius: 12px;
+    border-radius: 16px;
     border: 1px solid #34344c;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .game:hover {
-    transform: translateY(-8px);
+    transform: translateY(-10px);
     border-color: #a855f7;
+    box-shadow: 0 10px 30px #9333ea30;
 }
 
 .game h3 {
+    color: #ffffff;
+    font-size: 22px;
     margin-bottom: 15px;
 }
 
 .game p {
-    color: #bbbbbb;
+    color: #b8b8c9;
+    line-height: 1.6;
+    margin-bottom: 20px;
 }
 
 /* FOOTER */
+
 footer {
-    background: #151525;
+    background: #10101f;
     text-align: center;
-    padding: 25px;
-    color: #aaaaaa;
+    padding: 30px;
+    color: #9999ad;
+    border-top: 1px solid #292044;
 }
 
 /* MOBILE DESIGN */
+
 @media (max-width: 600px) {
     header {
         flex-direction: column;
@@ -119,10 +146,20 @@ footer {
     }
 
     nav a {
-        margin: 0 8px;
+        margin: 0 7px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 85px 15px;
     }
 
     .hero h2 {
-        font-size: 27px;
+        font-size: 32px;
+    }
+
+    .game {
+        width: 100%;
+        max-width: 320px;
     }
 }

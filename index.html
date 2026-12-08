@@ -4,59 +4,189 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GAMEZONE - Gaming World | Minecraft, Free Fire & Valorant</title>
+    <title>GAMEZONE | Ultimate Gaming Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        
+<aside class="sidebar">
+    <h1 class="logo">GAME<span>ZONE</span></h1>
 
-        <nav>
-            <a href="#">Home</a>
-            <a href="#games">Games</a>
-            <a href="#about">About</a>
-        </nav>
-    </header>
+    <p class="menu-title">MAIN MENU</p>
 
-    <section class="hero">
-        <h2>WELCOME TO GAMEZONE</h2>
-        <p>Your ultimate gaming destination!</p>
-        <a href="#games" class="btn">Explore Games</a>
-    </section>
+    <nav>
+        <a href="#home">⌂ Home</a>
+        <a href="#games">🎮 Discover Games</a>
+        <a href="#mario">🍄 Mario Zone</a>
+        <a href="#assistant">🤖 AI Assistant</a>
+        <a href="#news">📰 Gaming News</a>
+    </nav>
 
-    <section id="games">
-        <h2>POPULAR GAMES</h2>
+    <div class="sidebar-bottom">
+        <p>GAMEZONE X</p>
+        <small>LEVEL UP YOUR WORLD</small>
+    </div>
+</aside>
 
-        <div class="game">
-    <h3>Minecraft</h3>
-    <p>Build your own world.</p>
-    <a href="https://tlauncher.org/en/" target="_blank" class="btn">
-        Download Game
-    </a>
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">WELCOME TO THE NEXT LEVEL</p>
+                <h2>ENTER THE<br><span>GAMING WORLD</span></h2>
+                <p>Your ultimate destination for games, tools and gaming updates.</p>
+                <a href="#games" class="btn">EXPLORE GAMES</a>
+            </div>
+        </section>
+
+        <section id="games" class="section">
+            <h2>POPULAR GAMES</h2>
+            <p class="section-text">Choose your next adventure.</p>
+
+            
+<div class="game-container">
+
+    <div class="game minecraft">
+        <div class="game-content">
+            <span class="game-tag">SANDBOX • ADVENTURE</span>
+            <h3>MINECRAFT</h3>
+            <p>Build, explore and create your own world.</p>
+            <a href="https://leafclient.com/" target="_blank" rel="noopener noreferrer" class="btn">EXPLORE GAME</a>
+        </div>
+    </div>
+
+    <div class="game freefire">
+        <div class="game-content">
+            <span class="game-tag">BATTLE ROYALE</span>
+            <h3>FREE FIRE</h3>
+            <p>Enter the battlefield and test your skills.</p>
+            <a href="https://www.bluestacks.com/" target="_blank" rel="noopener noreferrer" class="btn">EXPLORE GAME</a>
+        </div>
+    </div>
+
+    <div class="game valorant">
+        <div class="game-content">
+            <span class="game-tag">TACTICAL • FPS</span>
+            <h3>VALORANT</h3>
+            <p>Master your abilities and compete.</p>
+            <a href="https://playvalorant.com/" target="_blank" rel="noopener noreferrer" class="btn">EXPLORE GAME</a>
+        </div>
+    </div>
+
+    <div class="game mario">
+        <div class="game-content">
+            <span class="game-tag">CLASSIC • ADVENTURE</span>
+            <h3>MARIO</h3>
+            <p>Discover a colorful platform adventure.</p>
+<a href="https://www.playsupermariobros.com/" target="_blank" rel="noopener noreferrer" class="btn">PLAY MARIO</a>
+        </div>
+    </div>
+
 </div>
+</section>
 
-        <div class="game">
-    <h3>Free Fire</h3>
-    <p>Experience exciting battles.</p>
-    <a href="https://www.bluestacks.com/" target="_blank" class="btn">
-        Play Free Fire
-    </a>
-</div>
+<section id="mario" class="section mario-zone">
+    <h2>MARIO ZONE</h2>
+    <p class="section-text">Welcome to the world of platform adventures!</p>
 
-       <div class="game">
-    <h3>Valorant</h3>
-    <p>Enter the battlefield.</p>
-    <a href="https://playvalorant.com/" target="_blank" class="btn">
-        Play Valorant
-    </a>
-</div>
-    </section>
+    <div class="assistant-box">
+        <h3>SUPER MARIO ADVENTURE</h3>
+        <p>Explore a colorful world full of fun and challenges.</p>
+        <a href="https://www.playsupermariobros.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn">
+            PLAY MARIO
+        </a>
+    </div>
+</section>
 
-    <footer id="about">
-        <p>© 2026 GAMEZONE</p>
-    </footer>
 
-    <script src="script.js"></script>
+
+
+<section id="assistant" class="section assistant">
+    <h2>GAMEZONE AI ASSISTANT</h2>
+    <p class="section-text">Your personal gaming helper.</p>
+
+    <div class="assistant-box">
+        <h3>🤖 GAMEZONE BOT</h3>
+
+        <div class="chat-messages" id="chatMessages">
+            <p class="bot-message">
+                Hello! Welcome to GAMEZONE. How can I help you?
+            </p>
+        </div>
+
+        <div class="chat-input">
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Ask me anything about gaming..."
+            >
+
+            <button class="btn" id="sendBtn" type="button">
+                SEND
+            </button>
+        </div>
+    </div>
+</section>
+
+<section id="community" class="section community">
+    <h2>GAMEZONE COMMUNITY</h2>
+    <p class="section-text">Be part of the next gaming generation.</p>
+
+    <div class="community-grid">
+
+        <div class="community-card">
+            <h3>👥 TOTAL MEMBERS</h3>
+            <p id="memberCount">0</p>
+            <span>Community members</span>
+        </div>
+
+        <div class="community-card">
+            <h3>🟢 ONLINE NOW</h3>
+            <p id="onlineCount">0</p>
+            <span>Currently online</span>
+        </div>
+
+        <div class="community-card">
+            <h3>⬇️ TOTAL DOWNLOADS</h3>
+            <p id="downloadCount">0</p>
+            <span>Downloads completed</span>
+        </div>
+
+        <div class="community-card">
+            <h3>🌍 TOTAL VISITORS</h3>
+            <p id="visitorCount">0</p>
+            <span>Website visits</span>
+        </div>
+
+    </div>
+
+    <div class="community-activity">
+        <h3>COMMUNITY ACTIVITY</h3>
+        <p>🚀 Be the first to join the GAMEZONE community!</p>
+    </div>
+</section>
+<section id="news" class="section">
+    <h2>GAMING NEWS</h2>
+   
+    <p class="section-text">Stay updated with the latest gaming world.</p>
+
+    <div class="assistant-box">
+        <h3>LATEST UPDATES</h3>
+        <p>Gaming news, new releases and announcements will appear here.</p>
+        <span class="game-tag">UPDATES COMING SOON</span>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 GAMEZONE. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<script type="module" src="firebase.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
